@@ -1,0 +1,1 @@
+{"type": "forge:add_spawns", "biomes": ["minecraft:badlands", "minecraft:savanna", "minecraft:windswept_savanna", "minecraft:desert"], "spawners": {"type": "ruhdas:kizilpul", "weight": 10, "minCount": 1, "maxCount": 2}}
